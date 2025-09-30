@@ -17,7 +17,7 @@ This project showcases a simple and modern UI where users can filter products by
 
 ## 🖼️ Demo
 
-🔗 [Live Demo]()  
+🔗 [Live Demo](https://zahra-babamohammadi.github.io/responsive-product-filter/)  
 
 ---
 
